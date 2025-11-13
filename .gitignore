@@ -1,0 +1,7 @@
+# Ignore model and training checkpoint files
+chatbot_model/
+results/
+*.bin
+*.safetensors
+*.pt
+*.json
